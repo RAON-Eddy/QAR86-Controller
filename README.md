@@ -1,5 +1,4 @@
 # QAR86 원격 컨트롤러 (QAR86 Remote Controller)
----
 
 **RAONTECH QAR86** 모니터 개발 및 테스트 환경을 위해 특별히 설계된 맞춤형 Android 기반 Bluetooth HID(Human Interface Device) 컨트롤러입니다. 해당 애플리케이션은 스마트폰을 무선 트랙패드로 변환하여, 별도의 마우스 없이도 데모 기기 및 안드로이드 기반 기기를 원활하게 제어할 수 있게 해줍니다.
 
